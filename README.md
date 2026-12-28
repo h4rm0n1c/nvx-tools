@@ -3,7 +3,8 @@
 Tools to study NVIDIA's closed Linux driver **580.178.04** without a GPU. They run the driver's own code and its firmware offline, compare the result
 with [nvdriver](https://github.com/nvdriver/nvdriver), and hold what was learned in one model. Chips: GM107, GP102 to GP108 and GV100.
 
-**Released as is. There is no support, and no more work is planned.** Licence: MIT (`LICENSE`). It is for research and interoperability.
+**This is a working research tool, and it is still growing.** Issues, corrections and pull requests are welcome, most of all a result that you can show is wrong.
+One person maintains it in their spare time, so answers can take a while. Licence: MIT (`LICENSE`). It is for research and interoperability.
 
 No file of NVIDIA is here: no driver, no firmware, no VBIOS. You supply them, and `setup.sh` checks them. Nothing here opens a GPU, except the recorder in
 `capture/`, which only watches a program that you start.
