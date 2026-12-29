@@ -1,5 +1,9 @@
 # nvx-tools
 
+**These tools are now part of [vbios-lab](https://github.com/h4rm0n1c/vbios-lab), in the folder [nvx/](https://github.com/h4rm0n1c/vbios-lab/tree/main/nvx).**
+New versions, corrections and the new command `nvx-vbios` are there; please open issues and pull requests there too. This repository is a read-only archive, and
+its history is also in vbios-lab.
+
 Tools to study NVIDIA's closed Linux driver **580.178.04** without a GPU. They run the driver's own code and its firmware offline, compare the result
 with [nvdriver](https://github.com/nvdriver/nvdriver), and hold what was learned in one model. Chips: GM107, GP102 to GP108 and GV100.
 
